@@ -1,0 +1,5 @@
+{
+  "name": "Monty Hall Problem Simulator",
+  "description": "A web application that simulates the famous Monty Hall problem. Users can play the game manually, view statistics for 'stick' vs 'switch' strategies, enable a random host mode, and run automated simulations to see the probabilities in action.",
+  "requestFramePermissions": []
+}
